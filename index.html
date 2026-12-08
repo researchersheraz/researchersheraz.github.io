@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ahmad Sheraz is a graduate researcher at Chosun University working on GeoAI, remote sensing, and label-efficient building change detection.">
+  <meta property="og:title" content="Ahmad Sheraz | GeoAI and Remote Sensing">
+  <meta property="og:description" content="Research, projects, and academic CV for Ahmad Sheraz.">
+  <title>Ahmad Sheraz | GeoAI and Remote Sensing</title>
+  <link rel="icon" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="Ahmad Sheraz home"><span class="brand-symbol" aria-hidden="true"></span> Ahmad Sheraz</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#presentations">Presentations</a>
+        <a class="cv-link" href="./cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow">GeoAI and remote sensing</p>
+        <h1 id="name">Ahmad Sheraz</h1>
+        <p class="hero-lead">I use satellite imagery and deep learning to study how the built environment changes.</p>
+        <p class="hero-bio">I’m a civil engineering master’s student and graduate research assistant at <a href="https://www.chosun.ac.kr/">Chosun University</a> in Gwangju, South Korea. My research focuses on building change detection, active learning, and training with fewer labels.</p>
+        <ul class="actions" aria-label="Contact and CV">
+          <li><a class="button" href="./cv.html">Academic CV</a></li>
+          <li><a class="text-link" href="mailto:researchersheraz@gmail.com">Email</a></li>
+          <li><a class="text-link" href="https://kr.linkedin.com/in/sherazjammuana">LinkedIn</a></li>
+        </ul>
+      </div>
+      <figure class="demo" aria-labelledby="demo-title">
+        <figcaption class="demo-header">
+          <span id="demo-title">Building change detection</span>
+          <span class="demo-meta">Illustration</span>
+        </figcaption>
+        <div class="demo-map">
+          <img id="map-image" src="./assets/urban-mask.webp" width="1080" height="640" alt="Illustrated neighbourhood with new building footprints highlighted in mint">
+        </div>
+        <div class="demo-footer">
+          <div class="choices" role="group" aria-label="Image comparison">
+            <button type="button" data-map="before" aria-pressed="false" aria-controls="map-image">Before</button>
+            <button type="button" data-map="after" aria-pressed="false" aria-controls="map-image">After</button>
+            <button type="button" data-map="mask" aria-pressed="true" aria-controls="map-image">Change mask</button>
+          </div>
+          <p id="map-caption" aria-live="polite"><span class="swatch" aria-hidden="true"></span> New footprints highlighted</p>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section divided" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title">Research</h2>
+        <p>Learning from fewer annotations in Earth observation.</p>
+      </div>
+      <div class="entry-list">
+        <article class="entry">
+          <p class="entry-type">Master’s thesis<small>Chosun University</small></p>
+          <div>
+            <h3>Structure-Guided Active Learning for Building Change Detection Using Footprint Geometry and Spatial Layout</h3>
+            <p>I study how building shape and spatial layout can help an active learning system choose which satellite image pairs to annotate.</p>
+            <p class="note">Supervisor: Prof. Myeong-Hun Jeong</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-type">Manuscript<small>In preparation</small></p>
+          <div>
+            <h3>Patch Acquisition Across Annotation Budgets for Building Change Detection</h3>
+            <p>Compares random and entropy-based patch selection across annotation budgets, with a supporting evaluation of CoreSet.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-type">Manuscript<small>In preparation</small></p>
+          <div>
+            <h3>Auxiliary Losses and Curriculum Scheduling for Building Change Detection under Label Scarcity</h3>
+            <p>Evaluates a structure-aware loss, its auxiliary terms, and curriculum scheduling under limited annotation budgets.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section divided" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects</h2>
+      </div>
+      <article class="project">
+        <div>
+          <p class="eyebrow">Team lead · Research prototype</p>
+          <h3>OpenWhyChange-Agent</h3>
+          <p>I led a student team building a GeoAI prototype that investigates possible causes of land-cover change. It combines Google Earth Engine, public geospatial data, and checks on the evidence behind each explanation.</p>
+          <p class="note">Team Excellence Award, Campus GeoBridge Research Challenge</p>
+        </div>
+        <ol class="project-steps" aria-label="Project workflow">
+          <li><span class="step-symbol step-location" aria-hidden="true"></span> Define a place and time</li>
+          <li><span class="step-symbol step-layers" aria-hidden="true"></span> Find and analyse geospatial data</li>
+          <li><span class="step-symbol step-evidence" aria-hidden="true"></span> Assess the evidence</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="section divided" id="presentations" aria-labelledby="presentations-title">
+      <div class="section-heading">
+        <h2 id="presentations-title">Selected presentations</h2>
+      </div>
+      <div class="entry-list talks">
+        <article class="entry">
+          <p class="entry-type">March 2026<small>San Francisco, USA</small></p>
+          <div>
+            <h3>Label-Efficient Building Change Detection Using Active Learning and Structure-Aware Loss</h3>
+            <p>American Association of Geographers Annual Meeting · First author, presented by a co-author</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-type">November 2026<small>Anyang, South Korea</small></p>
+          <div>
+            <h3>Beyond Uncertainty: Structure-Guided Active Learning for Building Change Detection</h3>
+            <p>KSIS Fall Conference · Author and presenter</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-type">May 2026<small>Seoul, South Korea</small></p>
+          <div>
+            <h3><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12879539">Hotspot-Aware Active Learning for Building Change Detection</a></h3>
+            <p>KSIS Spring Conference · Author and presenter</p>
+          </div>
+        </article>
+      </div>
+      <a class="text-link more-link" href="./cv.html#conferences">All conference contributions</a>
+    </section>
+
+    <section class="section divided recognition" id="awards" aria-labelledby="awards-title">
+      <div class="section-heading">
+        <h2 id="awards-title">Awards</h2>
+      </div>
+      <ul class="award-list">
+        <li><h3>Best Research Award</h3><p>KSIS Fall Conference, November 2026</p><p>For presenting my master’s thesis research.</p></li>
+        <li><h3>Excellence Award (Team)</h3><p>Campus GeoBridge Research Challenge, November 2026</p><p>For OpenWhyChange-Agent.</p></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>Ahmad Sheraz · Gwangju, South Korea</span>
+      <a href="mailto:researchersheraz@gmail.com">researchersheraz@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
