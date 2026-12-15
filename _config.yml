@@ -1,0 +1,6 @@
+title: Ahmad Sheraz
+url: https://researchersheraz.github.io
+baseurl: ""
+description: Researcher in artificial intelligence, spatial data science and applied machine learning.
+exclude:
+  - README.md
